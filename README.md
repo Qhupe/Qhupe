@@ -20,10 +20,10 @@ Merhaba, ben Ahmet Esat. Android'de Kotlin ve Java ile başladım, bugün kendi 
       <sub>Personal budgets and shared expenses</sub>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/sofra.svg" width="56" alt=""><br>
-      <b>Sofra</b><br>
-      Restoranda masanı ayırt, siparişini önceden ver.<br>
-      <sub>Table reservations and pre-orders</sub>
+      <img src="assets/nartbze.svg" width="56" alt=""><br>
+      <b>NartBze</b><br>
+      Kafkas dilleri ile Türkçe arasında sözlük ve dil öğrenme uygulaması.<br>
+      <sub>A dictionary and learning app for Caucasian languages and Turkish</sub>
     </td>
   </tr>
   <tr>
@@ -36,8 +36,8 @@ Merhaba, ben Ahmet Esat. Android'de Kotlin ve Java ile başladım, bugün kendi 
     <td width="50%" valign="top">
       <img src="assets/chainkle.svg" width="56" alt=""><br>
       <b>Chainkle</b><br>
-      Hesap açmadan oynanan, rekor kırmalı mobil oyun.<br>
-      <sub>A high-score mobile game, no account needed</sub>
+      Sayılı topları birleştir, rekorunu kır. Üye olunca ilerlemen hesabına kaydedilir.<br>
+      <sub>Merge numbered balls and beat your best, with progress saved to your account</sub>
     </td>
   </tr>
 </table>
