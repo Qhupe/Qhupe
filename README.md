@@ -1,38 +1,57 @@
-### Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Ahmet Esat Kopar, mobil uygulama geliştirici">
+</picture>
 
-Merhabalar ben Ahmet Esat Kopar, Fırat Üniversitesi 4. sınıf bilgisayar mühendisliği öğrencisiyim, 13 Haziran 1999 Kahramanmaraş doğumluyum, 4 yıldır java, kotlin, python, HTML, CSS konularında kendimi geliştirmeye çalıştım, Zamanımın çoğunu Android'de Java ve Kotlin dillerinde geçirdim. Şu an Mobil Platforma daha iyi hakim olmak için Flutter, Backend alanında ise C# .Net Teknolojileri konusunda kendimi geliştirmeye devam ediyor, desteklerinizi ve iş fırsatlarınızı bekliyorum.
+<br>
 
+Merhaba, ben Ahmet Esat. Android'de Kotlin ve Java ile başladım, bugün kendi mobil uygulamalarımı geliştiriyorum. Fırat Üniversitesi Bilgisayar Mühendisliği'nde okudum. Kod dışında gitar çalar, şarkı söylerim.
 
-Hello, I am Ahmet Esat Kopar, I am a 4th year computer engineering student at Fırat University, I was born in Kahramanmaraş on 13 June 1999, I tried to improve myself in java, kotlin, python, HTML, CSS for 4 years, I spent most of my time on android on java and kotlin languages. At the moment, I continue to work on improving myself on Flutter in order to have a better command of the Mobile Platform, and on C# .Net Technologies in the Backend area, and I look forward to your support and business opportunities.
+<sub>Hi, I'm Ahmet Esat, a mobile developer from Türkiye. I started on Android with Kotlin and Java, and now build my own apps.</sub>
 
-<!--
-**Qhupe/Qhupe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Uygulamalarım
 
-Here are some ideas to get you started:
--->
-- 🔭 I’m currently working on --> Flutter, Mobile, C#, .Net,Java Spring
-- 🌱 I’m currently learning --> Flutter, HTML, CSS, JavaScript, C#, .Net
-- 💬 Ask me about --> Kotlin,Flutter
-- 📫 How to reach me: -->hupesat@gmail.com
-- 😄 Pronouns: -->.Her
-- ⚡ Fun fact: -->playing guitar, sing,
-watching movies and series...
--->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/splitra.svg" width="56" alt=""><br>
+      <b>Splitra</b><br>
+      Bütçeni ve ortak harcamalarını takip et.<br>
+      <sub>Personal budgets and shared expenses</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/sofra.svg" width="56" alt=""><br>
+      <b>Sofra</b><br>
+      Restoranda masanı ayırt, siparişini önceden ver.<br>
+      <sub>Table reservations and pre-orders</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/lastdrop.svg" width="56" alt=""><br>
+      <b>LastDrop</b> · <a href="https://qhupe.github.io/lastdrop-test/">teste katıl</a><br>
+      Şarjın biterken yakınlarına SMS atar.<br>
+      <sub>Texts your emergency contacts before your battery dies</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/chainkle.svg" width="56" alt=""><br>
+      <b>Chainkle</b><br>
+      Hesap açmadan oynanan, rekor kırmalı mobil oyun.<br>
+      <sub>A high-score mobile game, no account needed</sub>
+    </td>
+  </tr>
+</table>
 
-[![Linkedin](https://i.stack.imgur.com/gVE0j.png) LinkedIn](https://www.linkedin.com/in/ahmet-esat-kopar-585841186/)
-[![Github Badge](https://img.shields.io/badge/-Github-000?style=quare&labelColor=000&logo=Github&logoColor=white&link=link)](github.com/Qhupe)
-[![Medium Badge](https://img.shields.io/badge/-Medium-757575?style=flat-quare&labelColor=757575&logo=Medium&logoColor=white&link=link)](https://medium.com/@aekopar) 
-[![Instagram Badge](https://img.shields.io/badge/-Instagram-C13584?style=flat-quare&labelColor=C13584&logo=instagram&logoColor=white&link=link)](www.instagram.com/aekopar)  
+## Kullandığım teknolojiler
 
+<img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,flutter,dart,firebase,cs,dotnet,spring,python" alt="Kotlin, Java, Android Studio, Flutter, Dart, Firebase, C#, .NET, Spring, Python">
 
+## Önceki çalışmalar
 
+- [HAVDetection](https://github.com/Qhupe/HAVDetection): Python ile bitirme projem
+- [sanayiForum](https://github.com/Qhupe/sanayiForum): Kotlin ile forum uygulaması demosu
+- [Python-ornekleri](https://github.com/Qhupe/Python-ornekleri): Python'a yeni başlayanlar için örnekler
 
-![Github stats 1](https://github-readme-stats.vercel.app/api?username=Qhupe&show_icons=true&theme=gradient) 
-![Github stats 2](https://github-readme-stats.vercel.app/api?username=Qhupe&show_icons=true&theme=radical)
+## İletişim
 
-
-
-
-
- <img src="https://cdn.dribbble.com/users/795597/screenshots/6081444/media/a6202c2c2e23fa89cf8f13e780e43976.gif" width="auto">
-
+[LinkedIn](https://www.linkedin.com/in/ahmet-esat-kopar-585841186/) · [Medium](https://medium.com/@aekopar) · [Instagram](https://www.instagram.com/aekopar) · [E-posta](mailto:hupesat@gmail.com)
